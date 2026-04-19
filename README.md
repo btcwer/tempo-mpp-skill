@@ -1,4 +1,4 @@
-# Tempo MPP Skill For AIsa API
+# Tempo MPP Skill For AIsa Endpoints
 
 Session-based paid API access to AIsa endpoints over Tempo MPP.
 
@@ -49,6 +49,7 @@ node scripts/setup.mjs balance
 ```
 
 Note:
+
 - `create-wallet` will automatically check on-chain balance and warn if USDC.e is below 1.
 
 5. Open a reusable session:
